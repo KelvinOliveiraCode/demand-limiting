@@ -18,7 +18,7 @@ An educational lab, working and tested (50 tests).
 - **Tariff** (`tarifa.py`): `Tarifa` with peak windows (`faixa_do_intervalo`), `custo_energia` and `custo_demanda` (contracted-demand overage).
 - **Shedding** (`corte.py`): `Carga` (priority, max daily time), `planejar_cortes` builds a `PlanoCorte`.
 - **Simulation** (`simulador.py`): `simular` estimates demand with the shedding applied; `comparar` yields a `Comparacao` with `PicoDia`; `ResultadoSimulacao`.
-- **Report** (`relatorio.py`): `analisar_dias` + `gerar_relatorio` — cost per day (isolated × with shedding), formatted (`_formata_moeda`, `_formata_kw`).
+- **Report** (`relatorio.py`): `analisar_dias` + `gerar_relatorio`, cost per day (isolated × with shedding), formatted (`_formata_moeda`, `_formata_kw`).
 - **CLI** (`demandlimit`): `simular` and `cargas`.
 
 ## Architecture
@@ -44,7 +44,7 @@ flowchart LR
 
 ## Repository layout
 
-```
+```text
 demand-limiting/
 ├── pyproject.toml · BRIEF.md
 ├── src/demandlimit/
@@ -80,7 +80,7 @@ PYTHONPATH=src python -m pytest tests/
 ## Technical decisions and trade-offs
 
 - **Simplified "branca" tariff model** (energy + demand): didactic; it does not cover distributed generation or tariff flags.
-- **Priority-based shedding with a daily time cap**: a realistic curtailable-loads plan.
+- Priority-based shedding with a daily time cap: a realistic curtailable-loads plan.
 
 ## Known limitations and roadmap
 
@@ -93,4 +93,4 @@ An individual project by Kelvin Oliveira, built with orchestrated AI agents and 
 
 ## License and author
 
-MIT — Copyright (c) 2026 Kelvin Rebelo de Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Rebelo de Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)

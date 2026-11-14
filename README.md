@@ -18,7 +18,7 @@ Laboratório educacional funcional e testado (50 testes).
 - **Tarifas** (`tarifa.py`): `Tarifa` com janelas de ponta (`faixa_do_intervalo`), `custo_energia` e `custo_demanda` (ultrapassagem da contratada).
 - **Cortes** (`corte.py`): `Carga` (prioridade, tempo máximo/dia), `planejar_cortes` monta um `PlanoCorte`.
 - **Simulação** (`simulador.py`): `simular` estima a demanda com cortes aplicados; `comparar` gera um `Comparacao` com `PicoDia`; `ResultadoSimulacao`.
-- **Relatório** (`relatorio.py`): `analisar_dias` + `gerar_relatorio` — custo por dia (isolado × com corte), formatado (`_formata_moeda`, `_formata_kw`).
+- **Relatório** (`relatorio.py`): `analisar_dias` + `gerar_relatorio`, custo por dia (isolado × com corte), formatado (`_formata_moeda`, `_formata_kw`).
 - **CLI** (`demandlimit`): `simular` e `cargas`.
 
 ## Arquitetura
@@ -44,7 +44,7 @@ flowchart LR
 
 ## Estrutura do repositório
 
-```
+```text
 demand-limiting/
 ├── pyproject.toml · BRIEF.md
 ├── src/demandlimit/
@@ -80,7 +80,7 @@ PYTHONPATH=src python -m pytest tests/
 ## Decisões técnicas e trade-offs
 
 - **Modelo tarifário branco simplificado** (energia + demanda): didático; não cobre Geração Distribuída ou bandeiras tarifárias.
-- **Cortes por prioridade com tempo máximo/dia**: plano realista de carga desmultável.
+- Cortes por prioridade com tempo máximo/dia: plano realista de carga desmultável.
 
 ## Limitações conhecidas e roadmap
 
@@ -93,4 +93,4 @@ Projeto individual de Kelvin Oliveira, construído com agentes de IA orquestrado
 
 ## Licença e autor
 
-MIT — Copyright (c) 2026 Kelvin Rebelo de Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Rebelo de Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)
